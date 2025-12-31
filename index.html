@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy New Year 2025 🍦</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  height:100vh;
+  font-family:'Segoe UI',sans-serif;
+  background:linear-gradient(135deg,#1a2a6c,#b21f1f,#fdbb2d);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:#fff;
+  overflow:hidden;
+}
+.card{
+  background:rgba(0,0,0,0.4);
+  padding:30px 25px;
+  border-radius:20px;
+  text-align:center;
+  max-width:380px;
+  width:100%;
+  z-index:2;
+}
+h1{font-size:1.9rem;}
+h2{font-size:1.2rem;color:#ffdede;}
+p{font-size:.95rem;line-height:1.6;}
+nav a{
+  display:inline-block;
+  margin:10px 8px;
+  padding:8px 14px;
+  border-radius:20px;
+  background:#fff;
+  color:#000;
+  text-decoration:none;
+  font-size:.85rem;
+}
+.particle{
+  position:absolute;
+  width:6px;height:6px;
+  border-radius:50%;
+  animation:fly .9s ease-out forwards;
+}
+@keyframes fly{
+  to{transform:translate(var(--x),var(--y)) scale(0);opacity:0;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h1>🎆 Happy New Year 2025 🎆</h1>
+  <h2>Dear Ice Cream 🍦</h2>
+
+  <p>
+    Naya saal, nayi shuruaat.  
+    Tap anywhere to celebrate 🎆
+  </p>
+
+  <nav>
+    <a href="message.html">New Year Message</a>
+    <a href="memories.html">A Note for You</a>
+  </nav>
+
+  <p style="font-size:.8rem;opacity:.8">
+    (Tap anywhere for fireworks)
+  </p>
+</div>
+
+<script>
+document.addEventListener('click',e=>{
+  const colors=['#ffeb3b','#ff4081','#00e5ff','#ffffff','#ff9100'];
+  for(let i=0;i<20;i++){
+    const p=document.createElement('div');
+    p.className='particle';
+    p.style.background=colors[Math.floor(Math.random()*colors.length)];
+    p.style.left=e.clientX+'px';
+    p.style.top=e.clientY+'px';
+    const a=Math.random()*2*Math.PI;
+    const d=Math.random()*120;
+    p.style.setProperty('--x',Math.cos(a)*d+'px');
+    p.style.setProperty('--y',Math.sin(a)*d+'px');
+    document.body.appendChild(p);
+    setTimeout(()=>p.remove(),900);
+  }
+});
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>New Year Message 🍦</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  min-height:100vh;
+  background:#f5f7fb;
+  font-family:'Segoe UI',sans-serif;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+}
+.card{
+  max-width:420px;
+  background:#fff;
+  padding:30px;
+  border-radius:16px;
+  box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+h1{font-size:1.6rem;margin-bottom:10px;}
+p{font-size:.95rem;line-height:1.7;color:#333;}
+a{
+  display:inline-block;
+  margin-top:15px;
+  text-decoration:none;
+  color:#fff;
+  background:#1a2a6c;
+  padding:8px 16px;
+  border-radius:20px;
+  font-size:.85rem;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h1>Happy New Year, Ice Cream 🍦</h1>
+
+  <p>
+    2025 ke liye meri professional wish yeh hai ki  
+    tumhari life growth, confidence aur new opportunities se bhari rahe.
+  </p>
+
+  <p>
+    Jo goals tum set karo, unhe achieve karne ki  
+    strength aur clarity hamesha tumhare saath rahe.
+  </p>
+
+  <p>
+    Aur personal note mein —  
+    bas apni sweetness kabhi kam mat hone dena 😄
+  </p>
+
+  <a href="index.html">← Back to Home</a>
+</div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>A Note for You 🍨</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  min-height:100vh;
+  background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+  font-family:'Segoe UI',sans-serif;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+}
+.card{
+  background:rgba(255,255,255,.95);
+  padding:30px;
+  border-radius:18px;
+  max-width:420px;
+  text-align:center;
+}
+h1{font-size:1.5rem;}
+p{font-size:.95rem;line-height:1.7;}
+a{
+  display:inline-block;
+  margin-top:15px;
+  text-decoration:none;
+  color:#000;
+  background:#ffdede;
+  padding:8px 16px;
+  border-radius:20px;
+  font-size:.85rem;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h1>One Small Note 🍨</h1>
+
+  <p>
+    Tum sirf Ice Cream naam se nahi,  
+    vibe se bhi ho — thodi sweet, thodi chill 😌
+  </p>
+
+  <p>
+    2025 mein bhi bas aise hi rehna,  
+    aur haan… stress aaye toh melt kar dena 😄
+  </p>
+
+  <a href="index.html">← Back to Home</a>
+</div>
+
+</body>
+</html>
